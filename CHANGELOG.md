@@ -4,6 +4,20 @@ Wszystkie istotne zmiany, usprawnienia oraz poprawki wprowadzone w aplikacji zos
 
 ---
 
+## [1.8.7] - Pełna obsługa 7 ikon koła emotek MyWhoosh oraz zunifikowany przycisk Połącz/Rozłącz
+
+### ✨ Nowe funkcje i ulepszenia
+- **Wszystkie 7 ikon koła emotek MyWhoosh (`HUD_EMOTE_1` – `HUD_EMOTE_7`):** Rozszerzono listę akcji `AVAILABLE_ACTIONS` oraz punkty `hud_points` o komplet ikon z panelu kołowego MyWhoosh: **Peace (✌️)**, **Wave (👋)**, **Fist Pump (✊)**, **Dab**, **Elbow Flick**, **Toast** oraz **Thumbs Up (👍)**.
+  - **Wymaganie kalibracji ikony buźki:** Aby przypisane ikony (`HUD Klik: Emotka #1`–`#7`) działały prawidłowo, w oknie `🎯 Kalibracja HUD` **musi być najpierw zmapowana ikona buźki otwierająca panel wyboru ikon** (`Emotki — ikona otwierająca koło`, `emote_btn`). Akcja automatycznie klika najpierw ikonę buźki, a po otwarciu panelu wybiera i klika przypisaną emotkę.
+- **Przewijane okno Kalibracji HUD (`HudCalibrationDialog`):** Dodano przewijany kontener (`Canvas` + `Scrollbar`) oraz obsługę i testowanie (`▶ Test`) wszystkich 7 punktów `emote_item_1` – `emote_item_7`.
+- **Niezawodne klikanie ikon na kole emotek (Unreal Engine):** Dodano automatyczne przekazanie fokusu do okna MyWhoosh (`focus_mywhoosh()`), współrzędne absolutne w `SendInput` (`MOUSEEVENTF_ABSOLUTE | MOUSEEVENTF_VIRTUALDESK`) oraz dopasowane czasy (`350 ms` na otwarcie koła i `120 ms` na rejestrację podświetlenia przed klikiem).
+- **Zunifikowany przycisk `Połącz` / `Rozłącz`:** Połączono dawne przyciski „Tylko połącz” i „Rozłącz” w jeden dynamiczny przycisk stanowy:
+  - **Czerwony `⏹ Rozłącz`** — gdy manetki są połączone.
+  - **Zielony `🔗 Połącz`** — gdy manetki są przypisane, ale rozłączone.
+  - **Szary `🔗 Połącz`** — gdy manetki nie są jeszcze przypisane (kliknięcie otwiera bezpośrednio okno przypisywania manetek).
+
+---
+
 ## [1.8.6] - Diagnostyka BLE Click v2 oraz aktualizacja instrukcji 24h Unlock
 
 ### ✨ Usprawnienia i dokumentacja

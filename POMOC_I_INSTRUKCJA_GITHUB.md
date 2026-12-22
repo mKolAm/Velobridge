@@ -299,13 +299,20 @@ Ponieważ MyWhoosh na PC ignoruje większość skrótów klawiaturowych poza zmi
 2. Przy wybranym punkcie (np. **Menu / Pauza**, **Wznów jazdę (Resume Ride)**, **Trzy kreski (☰)**, **Kamera / Widok**, **Rozjazd w LEWO / PRAWO**, **Emotki**) kliknij **`🎯 Wskaż`**, a następnie kliknij lewym przyciskiem myszy odpowiedni element w oknie MyWhoosh.
 3. Sprawdź działanie przyciskiem **`▶ Test`** — kursor przeskoczy na wskazaną ikonę i wykona kliknięcie.
 4. W głównym oknie VeloBridge przypisz wybrane akcje **`HUD Klik: ...`** do przycisków swoich manetek.
-5. **Akcje 2-etapowe:** `HUD Klik: Zmień kamerę` automatycznie klika najpierw `☰`, a potem wybrany widok; podobnie `HUD Klik: Emotka #1` / `#2` otwiera koło emotek i klika wybraną reakcję.
+5. **Akcje 2-etapowe i przypisywanie ikon emotek:**
+   - **`HUD Klik: Zmień kamerę`** automatycznie klika najpierw `☰`, a potem wybrany widok.
+   - **Przypisywanie ikon emotek (`HUD Klik: Emotka #1`–`#7`):** obsługuje wszystkie 7 ikon z koła MyWhoosh (**Peace**, **Wave**, **Fist Pump**, **Dab**, **Elbow Flick**, **Toast**, **Thumbs Up**). **Ważne:** aby dowolna przypisana ikona zadziałała, w oknie `🎯 Kalibracja HUD` **musi być najpierw zmapowana ikona buźki otwierająca panel wyboru ikon** (`Emotki — ikona otwierająca koło`). Bez niej VeloBridge nie otworzy koła przed kliknięciem wybranej emotki.
 
 ---
 
 ## 9. Historia zmian (Changelog)
 
-### Wersja 1.8.0 (Najnowsza)
+### Wersja 1.8.7 (Najnowsza)
+- **Wszystkie 7 ikon emotek MyWhoosh (`HUD_EMOTE_1` – `HUD_EMOTE_7`):** Możliwość przypisania do przycisków manetek dowolnej z 7 ikon koła emotek (Peace, Wave, Fist Pump, Dab, Elbow Flick, Toast, Thumbs Up) — po uprzednim zmapowaniu ikony buźki otwierającej panel wyboru ikon (`emote_btn`).
+- **Niezawodne klikanie koła emotek:** Przekazanie fokusu do MyWhoosh, współrzędne absolutne `SendInput` oraz dopasowane opóźnienia otwarcia koła i podświetlenia segmentu.
+- **Zunifikowany przycisk `Połącz` / `Rozłącz`:** Jeden przycisk zmieniający kolor i akcję zależnie od stanu (czerwony `Rozłącz`, zielony `Połącz` dla przypisanych manetek, szary `Połącz` otwierający okno przypisania manetek).
+
+### Wersja 1.8.0
 - **System Kalibracji HUD MyWhoosh (`🎯 Kalibracja HUD`):** Okno kalibracji unoszące się nad grą z funkcjami `🎯 Wskaż` oraz `▶ Test` i proporcjonalnym zapisem współrzędnych w `VeloBridge_config.json`.
 - **Nowe makra `HUD Klik: ...`:** Obsługa **Menu / Pauza**, **Wznów jazdę (Resume Ride)**, **Trzy kreski (`☰`)**, **2-etapowej zmiany kamery (`☰ → Widok`)**, **Rozjazdów (Skręt w Lewo / Prawo)**, **U-Turn** oraz **2-etapowych Emotek (`Emotki → Ikona 1 / 2`)**.
 - **Uporządkowana lista akcji:** Usunięto z menu niedziałające skróty klawiaturowe, zostawiając wyłącznie zmianę biegów i makra HUD.
